@@ -1,0 +1,63 @@
+{
+ "m": {
+  "date": "2026-12-05",
+  "items": [
+   {
+    "kind": "stickers",
+    "name": "Fruits And Veggies Sticker Collection",
+    "stars": 1
+   },
+   {
+    "kind": "stickers",
+    "name": "Auto Racing Sticker Collection",
+    "stars": 1
+   },
+   {
+    "kind": "stickers",
+    "name": "2025 Community Sticker Collection",
+    "stars": 1
+   },
+   {
+    "kind": "case",
+    "name": "Fever Case",
+    "stars": 2
+   },
+   {
+    "kind": "charms",
+    "name": "Missing Link Community Charm Collection",
+    "stars": 3
+   },
+   {
+    "kind": "charms",
+    "name": "Dr Boom Charm Collection",
+    "stars": 3
+   },
+   {
+    "kind": "charms",
+    "name": "Missing Link Charm Collection",
+    "stars": 3
+   },
+   {
+    "kind": "charms",
+    "name": "Small Arms Charm Collection",
+    "stars": 3
+   },
+   {
+    "kind": "collection",
+    "name": "The Spy Tech Collection",
+    "stars": 4
+   },
+   {
+    "kind": "collection",
+    "name": "The Arabesque Collection",
+    "stars": 4
+   },
+   {
+    "kind": "collection",
+    "name": "The Overpass 2024 Collection",
+    "stars": 4
+   }
+  ]
+ },
+ "sig": "152aaf1e4cc858129c58776226c02498bf3633365951a84a193d82c83d6611c40bd11c69cbf4bc99f903eb3406d80e10c8ee025dea11e4f95d005a029319e006"
+}
